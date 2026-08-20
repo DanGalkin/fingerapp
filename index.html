@@ -11,6 +11,7 @@
             margin: 0;
             padding: 20px;
             background-color: #f5f5f5;
+            color: #333;
         }
         .container {
             max-width: 800px;
@@ -39,13 +40,44 @@
         .section {
             margin: 40px 0;
         }
-        h1, h2 {
+        h1, h2, h3 {
             color: #333;
+        }
+        h1 {
+            margin-bottom: 5px;
+        }
+        h3 {
+            margin-top: 35px;
         }
         .contact-info {
             background: #f9f9f9;
             padding: 20px;
             border-radius: 5px;
+        }
+        .updated {
+            color: #666;
+            margin-top: 0;
+        }
+        blockquote {
+            margin: 20px 0;
+            padding: 15px 20px;
+            background: #f9f9f9;
+            border-left: 4px solid #ddd;
+            border-radius: 5px;
+        }
+        blockquote p {
+            margin: 8px 0;
+        }
+        code {
+            background: #eee;
+            padding: 2px 5px;
+            border-radius: 3px;
+            font-size: 0.9em;
+        }
+        hr {
+            margin: 40px 0;
+            border: none;
+            border-top: 1px solid #ddd;
         }
     </style>
 </head>
@@ -65,14 +97,103 @@
         </div>
 
         <div class="section">
-            <h2>Privacy Policy</h2>
-            <p>Last updated: 5 Dec 2024</p>
+            <h1>Privacy Policy</h1>
+            <p class="updated"><strong>Updated 20 August 2026</strong></p>
 
-            <p>This app (Finger) does not collect any personal data.</p>
+            <p>Finger app is a drawing mobile app for young children, made by one person. This page explains, in plain language, exactly what the app records and why. It's short, because the app collects very little.</p>
 
-            <p>We do not track user activity or share any information with third parties. The app is designed to work completely offline and does not require any permissions.</p>
+            <h3>In one minute</h3>
+            <ul>
+                <li>Finger <strong>never asks for a name, email, photo, voice or location.</strong> There's no sign-up and no account.</li>
+                <li>There is <strong>no advertising</strong> in the app. None. No ad networks, no tracking for ads, no advertising ID.</li>
+                <li>We <strong>do</strong> count how the app gets used — which drawings kids finish, which ones they give up on — so we can make it better.</li>
+                <li>Those counts are <strong>anonymous</strong>. They aren't linked to your child, your family, or any other app.</li>
+                <li>We don't sell any data to anyone, ever.</li>
+            </ul>
 
-            <p>If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at dangalkin@hey.com.</p>
+            <h3>Does the app know who my child is?</h3>
+            <p>No. And not in a "we promise not to look" way — the app has no way to find out. There is no login, no profile, no email box, no camera access, no microphone access, and no location access. It never asks your child a single question about themselves.</p>
+
+            <h3>Then what does it actually record?</h3>
+            <p>The app sends us a short note whenever something happens — a drawing was started, a drawing was finished, a screen was opened. Here's a real example of a complete record, exactly as we receive it:</p>
+
+            <blockquote>
+                <p><strong>A shape was completed</strong> — shape: <code>parrot</code>, category: <code>animals</code>, strokes: <code>7</code>, seconds: <code>41</code></p>
+                <p><em>Sent from:</em> Samsung Galaxy A14, Android 14, app version 1.0.3, English, Wi-Fi</p>
+                <p><em>Labelled:</em> <code>8f2c91a4</code> (a random number, explained below)</p>
+            </blockquote>
+
+            <p>That's it. There's no room in these notes for a name or a message, because the app only allows numbers, yes/no answers, and words from a short list we wrote in advance. Free text physically can't get in.</p>
+
+            <p>The complete list of what we count:</p>
+            <ul>
+                <li>The app was opened, and how many times this phone has opened it before</li>
+                <li>The rainbow at the start was traced, and how long it took</li>
+                <li>A category or the About screen was opened</li>
+                <li>A drawing was started, finished, replayed, or left unfinished — including which stroke your child stopped at</li>
+                <li>The grown-up check appeared, and whether it was solved</li>
+                <li>The purchase screen was opened, looked at, or closed</li>
+            </ul>
+
+            <p>We also see basic phone information with each note — the phone model, the Android or iOS version, the app version, screen size, language, and whether it was on Wi-Fi. That tells us things like "this drawing breaks on small screens." It's information about a phone, not about a person.</p>
+
+            <h3>What's the random number?</h3>
+            <p>Without some kind of label, we couldn't tell whether one child traced ten drawings or ten children traced one each — and that's the difference between an app kids love and one they abandon.</p>
+
+            <p>So when the app is first opened, it makes up a <strong>random number</strong> and stamps it on the notes. It's a number we invented, used by nobody else, connected to no name or email, and useless for recognising anyone in any other app or website.</p>
+
+            <p><strong>Delete the app and the number is gone for good.</strong> Reinstalling creates a brand-new one, unconnected to the old.</p>
+
+            <p>It is <em>not</em> an advertising ID. The app never asks for the permission that would let it read one.</p>
+
+            <h3>Why do we collect this at all?</h3>
+            <p>One reason: to make the app better for your child.</p>
+
+            <p>A concrete example. When we see that 60% of children abandon the octopus on stroke 6, that tells us stroke 6 is drawn badly and we should redraw it. Without that, we'd just be guessing which of 258 drawings are frustrating.</p>
+
+            <p>We do <strong>not</strong> use any of it for advertising, for building a picture of your child, or for anything else.</p>
+
+            <h3>Who else sees it?</h3>
+            <p>The counts are stored for us by <strong>PostHog</strong>, an analytics company that holds the data on our behalf, on <strong>servers in the European Union</strong>. They're contractually allowed to do nothing with it except store it for us.</p>
+
+            <p>Nobody else sees it. We don't sell it, we don't share it with advertisers or data brokers, and there are no other companies involved.</p>
+
+            <h3>How long do you keep it?</h3>
+            <p><strong>12 months</strong>, then it's deleted automatically. We don't keep children's data indefinitely, and we don't keep it longer than we need it.</p>
+
+            <h3>How do I turn it off?</h3>
+            <p><strong>Delete the app.</strong> Because we hold nothing that identifies your child, uninstalling stops all collection completely and erases the random number from the phone.</p>
+
+            <p>We'll be straight with you about one thing: if you email and ask us to delete your child's specific records, we can't find them — the notes carry no name and no account, only a random number we can't trace to anyone. That's a side effect of collecting almost nothing, not a dodge. Write to us and we'll tell you exactly what's held and do anything we're technically able to do.</p>
+
+            <h3>Who made this?</h3>
+            <p>Finger is made by <strong>Daniil Galkin</strong>, an individual developer.</p>
+            <ul>
+                <li>Email: <strong><a href="mailto:dangalkin@hey.com">dangalkin@hey.com</a></strong> — questions about privacy, or anything else. Every message gets read.</li>
+                <li>Postal address: <strong>43882, Spain, Tarragona, Segur de Calafell, Calle Peru, 15</strong></li>
+                <li>Telephone: <strong>+34 663899974</strong></li>
+            </ul>
+
+            <hr>
+
+            <h3>The legal details, briefly</h3>
+            <p><em>For completeness. The sections above are the substance — this is the same thing in the language regulators use.</em></p>
+
+            <p><strong>Who's responsible.</strong> Daniil Galkin is the data controller under the EU and UK GDPR, and the operator under the US Children's Online Privacy Protection Act (COPPA). This policy covers the Finger app (<code>com.watafun.finger</code>) on Google Play and the App Store.</p>
+
+            <p><strong>COPPA.</strong> The random number is a persistent identifier collected and used <em>solely to support the internal operations</em> of the app, as the COPPA Rule defines that term — maintaining and analysing how the app functions. No other personal information is collected from children. It is never used to contact a child, build a profile, serve behavioural advertising, or encourage more use of the app. Parents may review, refuse further collection of, and delete their child's information; the practical limit on identifying individual records is described above. We don't require a child to disclose more information than is reasonably necessary — the app asks for nothing.</p>
+
+            <p><strong>Data retention.</strong> Events are deleted 12 months after they are recorded, automatically. Children's data is not retained indefinitely.</p>
+
+            <p><strong>GDPR / UK GDPR.</strong> Our lawful basis is legitimate interests (Art. 6(1)(f)) in maintaining, securing and improving the app, balanced against children's rights by minimising the data: no identity, no profiling, no advertising, no location, no free text, and a short retention period. You may have rights of access, correction, deletion, restriction, objection and portability, and may complain to your national supervisory authority (in the UK, the ICO). Because the data is anonymous, Art. 11 applies — we won't collect more information about you purely to identify your records.</p>
+
+            <p><strong>Location and IP.</strong> Before each event is sent, the app overwrites the IP address with <code>0.0.0.0</code> and sets the flag instructing PostHog not to perform a geographic lookup. No country, region, city or coordinates are recorded.</p>
+
+            <p><strong>Identifiers we never transmit</strong>, in line with Google Play's Families policy: Android Advertising ID (AAID), Apple IDFA, IMEI, IMSI, MAC, SSID, BSSID, SIM serial, build serial.</p>
+
+            <p><strong>Processor.</strong> PostHog Inc. acts as our processor under a written data processing agreement, EU region. Data is transmitted over TLS. We disclose data only where legally compelled, and then only as far as required.</p>
+
+            <p><strong>Changes.</strong> If what we collect changes, we'll update this page and the date at the top. Where a change materially affects information already collected from children, we'll obtain any consent the law requires first. A summary of this policy is available in the app under <strong>About → Show Privacy Policy</strong>.</p>
         </div>
     </div>
 </body>
