@@ -98,9 +98,9 @@
 
         <div class="section">
             <h1>Privacy Policy</h1>
-            <p class="updated"><strong>Updated 20 August 2026</strong></p>
+            <p class="updated"><strong>Updated 9 December 2026</strong></p>
 
-            <p>Finger app is a drawing mobile app for young children, made by one person. This page explains, in plain language, exactly what the app records and why. It's short, because the app collects very little.</p>
+            <p>Finger is a drawing app for young children, developed by one person. This page explains, in plain language, exactly what the app records and why. It's short, because the app collects very little.</p>
 
             <h3>In one minute</h3>
             <ul>
@@ -108,6 +108,8 @@
                 <li>There is <strong>no advertising</strong> in the app. None. No ad networks, no tracking for ads, no advertising ID.</li>
                 <li>We <strong>do</strong> count how the app gets used — which drawings kids finish, which ones they give up on — so we can make it better.</li>
                 <li>Those counts are <strong>anonymous</strong>. They aren't linked to your child, your family, or any other app.</li>
+                <li>New drawings and stories <strong>arrive as ordinary file downloads</strong> from GitHub Pages. The app tells it nothing about your child.</li>
+                <li>Purchases are made by a grown-up and <strong>paid through Apple or Google</strong>. We never see payment details. To know whether a purchase is active, the app checks the store's purchase record through <strong>RevenueCat</strong>.</li>
                 <li>We don't sell any data to anyone, ever.</li>
             </ul>
 
@@ -126,13 +128,21 @@
             <p>That's it. There's no room in these notes for a name or a message, because the app only allows numbers, yes/no answers, and words from a short list we wrote in advance. Free text physically can't get in.</p>
 
             <p>The complete list of what we count:</p>
+
             <ul>
-                <li>The app was opened, and how many times this phone has opened it before</li>
+                <li>The app was opened, how many times this phone has opened it before, and whether premium is on</li>
                 <li>The rainbow at the start was traced, and how long it took</li>
-                <li>A category or the About screen was opened</li>
-                <li>A drawing was started, finished, replayed, or left unfinished — including which stroke your child stopped at</li>
+                <li>A category or the Settings screen was opened, and the app's language was changed there</li>
+                <li>A drawing was started, finished, replayed, or left unfinished — including which stroke your child stopped at, and, for a drawing of the day, which day's set it was from</li>
+                <li>The "Today" drawings were opened, and how many days old the newest set was</li>
+                <li>A story was opened, started, picked up where it was left, started over, finished, or left part-way — including which step it got to, which language it was told in, and whether the phone's sound was turned up for it</li>
+                <li>In Flow, which drawings were offered side by side, which one was picked, and how many rounds were played</li>
                 <li>The grown-up check appeared, and whether it was solved</li>
-                <li>The purchase screen was opened, looked at, or closed</li>
+                <li>A locked drawing was tapped (for a drawing of the day, with which day's set it was from), and the purchase screen was opened, looked at, or closed</li>
+                <li>On the purchase screen, which plan was picked, and whether the buy or restore button was tapped</li>
+                <li>Whether a purchase went through, was cancelled, failed or was restored, and for which plan — a failure is noted only as a reason from a short list, never the store's own message</li>
+                <li>The store couldn't be reached, or had nothing on sale</li>
+                <li>New drawings were downloaded, or a download did not finish — and how many were added or taken off</li>
             </ul>
 
             <p>We also see basic phone information with each note — the phone model, the Android or iOS version, the app version, screen size, language, and whether it was on Wi-Fi. That tells us things like "this drawing breaks on small screens." It's information about a phone, not about a person.</p>
@@ -156,18 +166,60 @@
             <h3>Who else sees it?</h3>
             <p>The counts are stored for us by <strong>PostHog</strong>, an analytics company that holds the data on our behalf, on <strong>servers in the European Union</strong>. They're contractually allowed to do nothing with it except store it for us.</p>
 
-            <p>Nobody else sees it. We don't sell it, we don't share it with advertisers or data brokers, and there are no other companies involved.</p>
+            <p>Nobody else sees these counts. We don't sell them, we don't share them with advertisers or data brokers, and no other company receives them.</p>
+
+            <p>The app talks to two other companies, each for one job only: <strong>GitHub</strong>, to download new drawings, and <strong>RevenueCat</strong>, to check purchases. Both are described below.</p>
+
+            <h3>Where do new drawings come from?</h3>
+            <p>From time to time we add new drawings, stories and a set of drawings for each day. They aren't sent to your child — the app fetches them, while it's open and online, the same way a web browser fetches a picture from a website. Once a drawing is on the phone, it works without the internet.</p>
+
+            <p>The files are kept on <strong>GitHub Pages</strong>, a file-hosting service run by <strong>GitHub, Inc.</strong> (part of Microsoft). Here is what that means:</p>
+
+            <ul>
+                <li>It's an ordinary file download. The app asks for a file by its name and gets the file back.</li>
+                <li>Like any website, GitHub's server sees the phone's <strong>IP address</strong> when it sends a file — that's how the internet delivers anything. It may keep that in its own server logs, under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</li>
+                <li>The app tells GitHub <strong>nothing about your child or the phone</strong>: no random number, no identifier of any kind, no cookies, no account, nothing about what your child draws.</li>
+                <li><strong>We don't receive GitHub's logs</strong> and never ask for them, so we can't connect a download to anyone.</li>
+            </ul>
+
+            <p>If the phone is offline, nothing is downloaded and every drawing already in the app still works.</p>
+
+            <h3>What about purchases?</h3>
+            <p>Some drawings — the drawings of past days — open with premium: a monthly subscription or a one-time purchase. The purchase screen sits behind the grown-up check, so a child can't reach it alone.</p>
+
+            <p><strong>Payment goes through Apple or Google.</strong> You pay with your App Store or Google Play account, under their terms and privacy policies. We never see your card, your name, your email or your store account.</p>
+
+            <p>To know whether premium is active on this phone — and to bring it back after a reinstall or on a new phone — the app uses <strong>RevenueCat</strong>, a company that checks purchases for app developers. Here is what that means:</p>
+
+            <ul>
+                <li>When a purchase is made or restored, the app hands RevenueCat <strong>the store's record of the purchase</strong>: which plan, when, at what price and in which currency and store country, and the store's own transaction number. RevenueCat checks the record with Apple or Google and tells the app whether premium is on.</li>
+                <li>The record is labelled with <strong>a second random number</strong>, created on the phone for purchases only. It is not the analytics number, and the two are never connected: RevenueCat doesn't send anything to PostHog and PostHog doesn't send anything to RevenueCat.</li>
+                <li>Like any server, RevenueCat sees the phone's <strong>IP address</strong> when the app talks to it.</li>
+                <li>The app <strong>doesn't give RevenueCat</strong> a name, an email, an advertising ID or any device identifier, and nothing about what your child draws.</li>
+                <li>We see the purchase records in RevenueCat's dashboard, and totals such as how many people chose each plan. We use them only to provide premium and to understand sales — never for advertising.</li>
+            </ul>
+
+            <p>RevenueCat, Inc. is based in the United States and keeps the data on <strong>servers in the United States</strong> (Amazon Web Services). It handles the data only on our behalf, under a data processing agreement that is part of its terms. The companies it relies on are listed at <a href="https://www.revenuecat.com/subprocessors">revenuecat.com/subprocessors</a>.</p>
+
+            <p>Purchase records are kept <strong>for as long as premium can be restored with them</strong> — for a one-time purchase, that's as long as Finger is offered in the stores — or until you ask us to delete them (see "How do I turn it off?").</p>
 
             <h3>How long do you keep it?</h3>
-            <p><strong>12 months</strong>, then it's deleted automatically. We don't keep children's data indefinitely, and we don't keep it longer than we need it.</p>
+            <p>The usage counts: <strong>12 months</strong>, then they're deleted automatically. We don't keep children's data indefinitely, and we don't keep it longer than we need it.</p>
+
+            <p>Purchase records: see "What about purchases?" above.</p>
 
             <h3>How do I turn it off?</h3>
-            <p><strong>Delete the app.</strong> Because we hold nothing that identifies your child, uninstalling stops all collection completely and erases the random number from the phone.</p>
+            <p><strong>Delete the app.</strong> Because we hold nothing that identifies your child, uninstalling stops all collection completely and erases both random numbers from the phone. It also stops the downloads of new drawings.</p>
 
-            <p>We'll be straight with you about one thing: if you email and ask us to delete your child's specific records, we can't find them — the notes carry no name and no account, only a random number we can't trace to anyone. That's a side effect of collecting almost nothing, not a dodge. Write to us and we'll tell you exactly what's held and do anything we're technically able to do.</p>
+            <p>If you'd rather keep the app, turning the phone's internet off (flight mode, say) stops both the counts and the downloads. The app works the same without them — only new drawings won't arrive, and purchases can't be made or checked.</p>
+
+            <p>Deleting the app doesn't delete a purchase record already at RevenueCat, because that record is what brings premium back if you reinstall. To have it deleted, email us the order number from the store's receipt (Apple's "Order ID", or Google's order number starting with "GPA."): that's the only way we can find it, since the record carries no name. Deleting the record doesn't cancel a subscription — cancel it in your App Store or Google Play account.</p>
+
+            <p>We'll be straight with you about one thing: if you email and ask us to delete your child's usage counts, we can't find them — the notes carry no name and no account, only a random number we can't trace to anyone. That's a side effect of collecting almost nothing, not a dodge. Write to us and we'll tell you exactly what's held and do anything we're technically able to do.</p>
 
             <h3>Who made this?</h3>
             <p>Finger is made by <strong>Daniil Galkin</strong>, an individual developer.</p>
+
             <ul>
                 <li>Email: <strong><a href="mailto:dangalkin@hey.com">dangalkin@hey.com</a></strong> — questions about privacy, or anything else. Every message gets read.</li>
                 <li>Postal address: <strong>43882, Spain, Tarragona, Segur de Calafell, Calle Peru, 15</strong></li>
@@ -181,19 +233,21 @@
 
             <p><strong>Who's responsible.</strong> Daniil Galkin is the data controller under the EU and UK GDPR, and the operator under the US Children's Online Privacy Protection Act (COPPA). This policy covers the Finger app (<code>com.watafun.finger</code>) on Google Play and the App Store.</p>
 
-            <p><strong>COPPA.</strong> The random number is a persistent identifier collected and used <em>solely to support the internal operations</em> of the app, as the COPPA Rule defines that term — maintaining and analysing how the app functions. No other personal information is collected from children. It is never used to contact a child, build a profile, serve behavioural advertising, or encourage more use of the app. Parents may review, refuse further collection of, and delete their child's information; the practical limit on identifying individual records is described above. We don't require a child to disclose more information than is reasonably necessary — the app asks for nothing.</p>
+            <p><strong>COPPA.</strong> The analytics random number is a persistent identifier collected and used <em>solely to support the internal operations</em> of the app, as the COPPA Rule defines that term — maintaining and analysing how the app functions. The purchase random number is likewise used solely to support internal operations: to provide the premium features a parent bought and to keep them working after a reinstall. Purchases are made by a parent, behind a parental gate, and payment is handled by Apple or Google. No other personal information is collected from children. Neither identifier is ever used to contact a child, build a profile, serve behavioural advertising, or encourage more use of the app. Parents may review, refuse further collection of, and delete their child's information; the practical limit on identifying individual records is described above. We don't require a child to disclose more information than is reasonably necessary — the app asks for nothing.</p>
 
-            <p><strong>Data retention.</strong> Events are deleted 12 months after they are recorded, automatically. Children's data is not retained indefinitely.</p>
+            <p><strong>Data retention.</strong> Analytics events are deleted 12 months after they are recorded, automatically. Purchase records are kept for as long as the purchase can be restored with them, or until deletion is requested. Children's data is not retained indefinitely.</p>
 
-            <p><strong>GDPR / UK GDPR.</strong> Our lawful basis is legitimate interests (Art. 6(1)(f)) in maintaining, securing and improving the app, balanced against children's rights by minimising the data: no identity, no profiling, no advertising, no location, no free text, and a short retention period. You may have rights of access, correction, deletion, restriction, objection and portability, and may complain to your national supervisory authority (in the UK, the ICO). Because the data is anonymous, Art. 11 applies — we won't collect more information about you purely to identify your records.</p>
+            <p><strong>GDPR / UK GDPR.</strong> For analytics, our lawful basis is legitimate interests (Art. 6(1)(f)) in maintaining, securing and improving the app, balanced against children's rights by minimising the data: no identity, no profiling, no advertising, no location, no free text, and a short retention period. For purchases, the lawful basis is performance of a contract (Art. 6(1)(b)): checking the store's purchase record is necessary to provide the premium features the buyer paid for; the totals we see in RevenueCat's dashboard rely on legitimate interests (Art. 6(1)(f)) in understanding sales. You may have rights of access, correction, deletion, restriction, objection and portability, and may complain to your national supervisory authority (in the UK, the ICO). Because the analytics data is anonymous, Art. 11 applies — we won't collect more information about you purely to identify your records.</p>
 
-            <p><strong>Location and IP.</strong> Before each event is sent, the app overwrites the IP address with <code>0.0.0.0</code> and sets the flag instructing PostHog not to perform a geographic lookup. No country, region, city or coordinates are recorded.</p>
+            <p><strong>Location and IP.</strong> Before each analytics event is sent, the app overwrites the IP address with <code>0.0.0.0</code> and sets the flag instructing PostHog not to perform a geographic lookup. No country, region, city or coordinates are recorded with analytics. RevenueCat receives the IP address of its requests, and the store's purchase record includes the store's country.</p>
 
-            <p><strong>Identifiers we never transmit</strong>, in line with Google Play's Families policy: Android Advertising ID (AAID), Apple IDFA, IMEI, IMSI, MAC, SSID, BSSID, SIM serial, build serial.</p>
+            <p><strong>Content downloads.</strong> New drawings, stories and daily sets are fetched with plain HTTPS requests from GitHub Pages (<code>dangalkin.github.io</code>), operated by GitHub, Inc. The requests carry no identifier, cookie or information about the child or the device beyond what every HTTPS request carries (the IP address, and the standard software tag of the app's networking library). GitHub receives the IP address as the host of the files, under its own terms, and is not our processor: we don't instruct it to collect anything, and we neither receive nor request its logs. Under COPPA, the IP address is used solely to deliver the file, which is support for the internal operations of the app.</p>
 
-            <p><strong>Processor.</strong> PostHog Inc. acts as our processor under a written data processing agreement, EU region. Data is transmitted over TLS. We disclose data only where legally compelled, and then only as far as required.</p>
+            <p><strong>Identifiers we never transmit</strong>, in line with Google Play's Families policy: Android Advertising ID (AAID), Apple IDFA, IMEI, IMSI, MAC, SSID, BSSID, SIM serial, build serial. The app doesn't switch on RevenueCat's collection of device identifiers.</p>
 
-            <p><strong>Changes.</strong> If what we collect changes, we'll update this page and the date at the top. Where a change materially affects information already collected from children, we'll obtain any consent the law requires first. A summary of this policy is available in the app under <strong>About → Show Privacy Policy</strong>.</p>
+            <p><strong>Processors.</strong> We have two processors, each acting under a written data processing agreement. <strong>PostHog Inc.</strong> stores the analytics, in its EU region. <strong>RevenueCat, Inc.</strong> checks and stores purchase records, in the United States; its data processing agreement is part of its terms, and transfers of personal data from the EU and UK rely on the European Commission's Standard Contractual Clauses (with the UK addendum). Its subprocessors are listed at <a href="https://www.revenuecat.com/subprocessors">revenuecat.com/subprocessors</a>. Data is transmitted over TLS. We disclose data only where legally compelled, and then only as far as required.</p>
+
+            <p><strong>Changes.</strong> If what we collect changes, we'll update this page and the date at the top. Where a change materially affects information already collected from children, we'll obtain any consent the law requires first. A summary of this policy is available in the app under <strong>Settings → Show Privacy Policy</strong>.</p>
         </div>
     </div>
 </body>
